@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Car Rental films</title>
+<style>
+  body { margin: 0; font: 17px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; color: #102a43; background: #f5f7fa; }
+  main { max-width: 960px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { margin: 0 0 8px; font-size: 32px; }
+  h2 { margin: 48px 0 8px; font-size: 24px; }
+  h3 { margin: 24px 0 8px; font-size: 18px; }
+  video { display: block; width: 100%; height: auto; background: #0b2540; border-radius: 8px; }
+  video.portrait { width: auto; max-width: 100%; max-height: 80vh; }
+  .row { display: flex; flex-wrap: wrap; gap: 16px; }
+  .row figure { margin: 0; }
+  figcaption { font-weight: 600; margin-bottom: 6px; }
+  a { color: #0b5cad; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Car Rental films</h1>
+  <p>Software to run a small car rental agency in Tunisia: fleet, bookings, contracts and the cash book. The films use the same made-up demo data as the screenshots. Code, screenshots and how it was built: <a href="https://github.com/mkhinini-motaz/car-rental">the repository on GitHub</a>.</p>
+
+  <h2 id="demo">26 s demo</h2>
+  <p>The paper notebook, the planning board, client check-in, import from Excel, themes.</p>
+  <h3 id="demo-en">English</h3>
+  <video controls preload="metadata" poster="media/posters/brag.jpg" src="media/brag.mp4"></video>
+  <h3 id="demo-ar" lang="ar">العربية</h3>
+  <video controls preload="none" poster="media/posters/brag-ar.jpg" src="media/brag-ar.mp4" lang="ar"></video>
+
+  <h2 id="product">Product film (2 min 27 s)</h2>
+  <p>A day in an agency on the web app, from the first call to the cash book and the monthly report.</p>
+  <h3 id="product-en">English</h3>
+  <video controls preload="none" poster="media/posters/promo-en.jpg" src="media/promo-en.mp4"></video>
+  <h3 id="product-fr" lang="fr">Français</h3>
+  <video controls preload="none" poster="media/posters/promo-fr.jpg" src="media/promo-fr.mp4" lang="fr"></video>
+  <h3 id="product-ar" lang="ar">العربية</h3>
+  <video controls preload="none" poster="media/posters/promo-ar.jpg" src="media/promo-ar.mp4" lang="ar"></video>
+
+  <h2 id="cartoon">Cartoon film (2 min 34 s)</h2>
+  <p>The same day told with cartoon staff and a client, with the app screens cut in.</p>
+  <h3 id="cartoon-en">English</h3>
+  <video controls preload="none" poster="media/posters/cartoon-en.jpg" src="media/cartoon-en.mp4"></video>
+  <h3 id="cartoon-fr" lang="fr">Français</h3>
+  <video controls preload="none" poster="media/posters/cartoon-fr.jpg" src="media/cartoon-fr.mp4" lang="fr"></video>
+  <h3 id="cartoon-ar" lang="ar">العربية</h3>
+  <video controls preload="none" poster="media/posters/cartoon-ar.jpg" src="media/cartoon-ar.mp4" lang="ar"></video>
+
+  <h2 id="short">Short vertical film (36 s)</h2>
+  <p>The phone app, from the paper notebook to reservations, signing and reports.</p>
+  <div class="row">
+    <figure id="short-en"><figcaption>English</figcaption><video class="portrait" controls preload="none" poster="media/posters/short-en.jpg" src="media/short-en.mp4"></video></figure>
+    <figure id="short-fr" lang="fr"><figcaption>Français</figcaption><video class="portrait" controls preload="none" poster="media/posters/short-fr.jpg" src="media/short-fr.mp4"></video></figure>
+    <figure id="short-tnar" lang="ar"><figcaption>Tunisian Arabic</figcaption><video class="portrait" controls preload="none" poster="media/posters/short-tnar.jpg" src="media/short-tnar.mp4"></video></figure>
+  </div>
+</main>
+</body>
+</html>

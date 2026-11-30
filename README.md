@@ -8,7 +8,7 @@ I built it with Claude Code from September 2026. I wrote a first version by hand
 
 ![Today: the cars going out and coming back, with what is owed](docs/screenshots/02-today.png)
 
-[![26 second demo](docs/media/demo.gif)](docs/media/brag.mp4)
+[![26 second demo](docs/media/demo.gif)](https://mkhinini-motaz.github.io/car-rental/#demo)
 
 A 26 second demo: the planning board, the client check-in page, importing the old notebook, and the themes.
 
@@ -166,12 +166,12 @@ The owner picks one of 18 themes (navy, plate, noir, racing, oxblood, electric, 
 
 ## Videos
 
-- [26 s demo](docs/media/brag.mp4): the paper notebook, the planning board, client check-in, import from Excel, themes. English, or [Arabic](docs/media/brag-ar.mp4).
-- Product film, 2 min 27 s: a day in an agency on the web app, from the first call to the cash book and the monthly report. [English](docs/media/promo-en.mp4), [French](docs/media/promo-fr.mp4), [Arabic](docs/media/promo-ar.mp4).
-- Cartoon film, 2 min 34 s: the same day told with cartoon staff and a client, with the app screens cut in. [English](docs/media/cartoon-en.mp4), [French](docs/media/cartoon-fr.mp4), [Arabic](docs/media/cartoon-ar.mp4).
-- Short vertical film, 36 s: the phone app, from the paper notebook to reservations, signing and reports. [English](docs/media/short-en.mp4), [French](docs/media/short-fr.mp4), [Tunisian Arabic](docs/media/short-tnar.mp4).
+- [26 s demo](https://mkhinini-motaz.github.io/car-rental/#demo-en): the paper notebook, the planning board, client check-in, import from Excel, themes. English, or [Arabic](https://mkhinini-motaz.github.io/car-rental/#demo-ar).
+- Product film, 2 min 27 s: a day in an agency on the web app, from the first call to the cash book and the monthly report. [English](https://mkhinini-motaz.github.io/car-rental/#product-en), [French](https://mkhinini-motaz.github.io/car-rental/#product-fr), [Arabic](https://mkhinini-motaz.github.io/car-rental/#product-ar).
+- Cartoon film, 2 min 34 s: the same day told with cartoon staff and a client, with the app screens cut in. [English](https://mkhinini-motaz.github.io/car-rental/#cartoon-en), [French](https://mkhinini-motaz.github.io/car-rental/#cartoon-fr), [Arabic](https://mkhinini-motaz.github.io/car-rental/#cartoon-ar).
+- Short vertical film, 36 s: the phone app, from the paper notebook to reservations, signing and reports. [English](https://mkhinini-motaz.github.io/car-rental/#short-en), [French](https://mkhinini-motaz.github.io/car-rental/#short-fr), [Tunisian Arabic](https://mkhinini-motaz.github.io/car-rental/#short-tnar).
 
-The films use the same made-up demo data as the screenshots.
+The films use the same made-up demo data as the screenshots. [Watch them all on one page](https://mkhinini-motaz.github.io/car-rental/).
 
 ## Run locally
 
